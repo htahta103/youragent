@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(fvm list:*)",
+      "Bash(fvm use:*)",
+      "Bash(fvm flutter:*)",
+      "Bash(fvm releases:*)",
+      "Bash(fvm install:*)",
+      "Bash(fvm global:*)"
+    ],
+    "additionalDirectories": [
+      "/Users/andy"
+    ]
+  }
+}

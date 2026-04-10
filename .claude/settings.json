@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/andy/funlet-API/**)",
+      "Read(//Users/andy/**)",
+      "WebSearch",
+      "WebFetch(domain:blog.google)",
+      "WebFetch(domain:pub.dev)",
+      "WebFetch(domain:android-developers.googleblog.com)",
+      "WebFetch(domain:ai.google.dev)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:deepmind.google)",
+      "WebFetch(domain:avenchat.com)",
+      "WebFetch(domain:developers.googleblog.com)",
+      "WebFetch(domain:flutter.dev)",
+      "WebFetch(domain:gemini.google.com)",
+      "Bash(git init:*)",
+      "Edit(/.claude/skills/flutter-architect/**)",
+      "Edit(/.claude/skills/gemma-integrator/**)",
+      "Edit(/.claude/skills/feature-dev/**)",
+      "Edit(/.claude/skills/debugging/**)",
+      "Edit(/.claude/skills/planning/**)",
+      "Bash(gh api:*)",
+      "Edit(/.claude/skills/stitch-design/**)",
+      "Edit(/.claude/skills/enhance-prompt/**)",
+      "Edit(/.claude/skills/design-md/**)",
+      "Edit(/.claude/skills/stitch-loop/**)",
+      "Bash(flutter --version)"
+    ],
+    "additionalDirectories": [
+      "/Users/andy/youragent/.claude/skills"
+    ]
+  }
+}
